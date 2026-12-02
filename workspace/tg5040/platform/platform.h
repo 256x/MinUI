@@ -127,7 +127,7 @@ extern int is_brick;
 
 ///////////////////////////////
 
-#define MAIN_ROW_COUNT (is_brick?7:8)
+#define MAIN_ROW_COUNT (is_brick?10:8)
 #define PADDING (is_brick?5:40)
 
 ///////////////////////////////

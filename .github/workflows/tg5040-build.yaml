@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - '.github/workflows/tg5040-build.yaml'
+      - 'workspace/**'
 
 jobs:
   build:
